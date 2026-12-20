@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/MdISBAULHAQUE/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/MdISBAULHAQUE/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1992-find-all-groups-of-farmland](https://github.com/MdISBAULHAQUE/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/MdISBAULHAQUE/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/MdISBAULHAQUE/DSA/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/MdISBAULHAQUE/DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MdISBAULHAQUE/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MdISBAULHAQUE/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1096-brace-expansion-ii](https://github.com/MdISBAULHAQUE/DSA/tree/master/1096-brace-expansion-ii) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/MdISBAULHAQUE/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/MdISBAULHAQUE/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MdISBAULHAQUE/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Geometry
 |  |
@@ -304,4 +306,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/MdISBAULHAQUE/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/MdISBAULHAQUE/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
